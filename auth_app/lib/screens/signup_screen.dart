@@ -15,7 +15,7 @@ class _SignupScreenState extends State<SignupScreen> {
 
   void signup() {
     if (_formKey.currentState!.validate()) {
-      Navigator.pop(context); // يرجع للوجين
+      Navigator.pop(context); 
     }
   }
 
